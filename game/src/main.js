@@ -3,7 +3,8 @@
    A complete offline 2D open-world game in one canvas: a 4200x3000 valley with a
    port city, pine forest, mirror lake, frostpeak, ember dunes and sunfield farm.
    Walk or drive, follow eight courier quests between named landmarks, watch the
-   day turn and the weather roll in. No assets, no network: every pixel is drawn. */
+   day turn and the weather roll in. No assets, no network: every pixel is drawn.
+   The seeded world is deterministic, so screenshot poses stay stable between runs. */
 const cv = document.getElementById('game'), ctx = cv.getContext('2d');
 const W = 1280, H = 720, WORLD = { w: 4200, h: 3000 };
 const params = new URLSearchParams(location.search);
